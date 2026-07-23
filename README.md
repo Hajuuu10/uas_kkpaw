@@ -1,70 +1,140 @@
-# Getting Started with Create React App
+![React](https://img.shields.io/badge/React-19-blue)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-purple)
+![Axios](https://img.shields.io/badge/Axios-Latest-green)
+![API-TheMealDB-red](https://img.shields.io/badge/API-TheMealDB-red)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 🍽 Meal Explorer
 
-## Available Scripts
+Aplikasi web berbasis React JS untuk menjelajahi berbagai makanan dari seluruh dunia menggunakan TheMealDB API.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📌 Deskripsi
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Meal Explorer merupakan aplikasi React yang memungkinkan pengguna mencari berbagai makanan, melihat detail resep, menyimpan makanan favorit, serta melakukan login sederhana menggunakan Local Storage.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🚀 Teknologi
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- React JS
+- React Router DOM
+- Axios
+- Bootstrap 5
+- Context API
+- Local Storage
+- SweetAlert2
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🌐 API
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+TheMealDB API
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+https://www.themealdb.com/api.php
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ✨ Fitur
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Login
+- Register
+- Protected Route
+- Home
+- Meal List
+- Meal Detail
+- Search Meal
+- Filter Category
+- Sorting
+- Pagination
+- Favorite CRUD
+- Responsive Design
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📂 Struktur Folder
 
-## Learn More
+src/
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+components/
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+pages/
 
-### Code Splitting
+context/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+routes/
 
-### Analyzing the Bundle Size
+services/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+layouts/
 
-### Making a Progressive Web App
+hooks/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+styles/
 
-### Advanced Configuration
+utils/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+assets/
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📷 Halaman
 
-### `npm run build` fails to minify
+- Home
+- Meals
+- Detail Meal
+- Favorites
+- Search
+- Login
+- Register
+- Profile
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## ▶️ Cara Menjalankan
+
+Install dependency
+
+```bash
+npm install
+```
+
+Jalankan project
+
+```bash
+npm start
+```
+
+Project akan berjalan di
+
+```
+http://localhost:3000
+```
+
+---
+
+## 📦 Dependency
+
+```bash
+npm install react-router-dom axios bootstrap sweetalert2
+```
+
+---
+
+## 📄 Author
+
+Nama :
+
+NIM :
+
+Program Studi :
+
+TRPL
+
+Politeknik Wilmar Bisnis Indonesia
+
+---
+
+## 📄 License
+
+Free for educational purposes.
